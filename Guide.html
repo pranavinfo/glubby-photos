@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Glubby Photos · User guide</title>
+<style>html{color-scheme:light dark}body{font:17px/1.62 -apple-system,BlinkMacSystemFont,sans-serif;max-width:700px;margin:5vh auto;padding:24px;color:light-dark(#25252c,#ebebf2)}small{letter-spacing:2px;font-size:12px;font-weight:600;color:light-dark(#5544a8,#b8affe)}h1{font-size:40px;letter-spacing:-1.6px;margin:4px 0}h2{font-size:24px;letter-spacing:-.6px;margin:36px 0 12px;padding-top:20px;border-top:1px solid #8884;break-after:avoid}li{margin-bottom:10px}ul{padding-left:22px}code{font-size:14px}p,li{break-inside:avoid}</style><main><small>USER GUIDE</small><h1>Glubby Photos</h1>
+<p>Open <strong>Glubby Photos</strong> in your personal Applications folder. Choose <strong>Choose Folder</strong> and select a folder containing photos or videos. Subfolders are included. Glubby works directly on those files, so keep a backup of important originals.</p>
+<h2>Scan and resume</h2>
+<p>The progress bar shows discovery, analysis and grouping. Analysis counts cover items requiring work. Cached items and failures appear separately. If you quit during analysis, reopen the app with the folder or external drive available. The app checks the files again and reuses completed analysis. The current file may need another pass.</p>
+<ul>
+<li><strong>Scan Again</strong> checks for additions, edits and removals. It reuses unchanged successful results and retries failures.</li>
+<li><strong>Choose Folder</strong> starts a fresh analysis, even for the same folder. Saved choices, Trash and rename history belong to that folder.</li>
+<li><strong>Cancel</strong> discards the unfinished scan and keeps the last completed view. If the window is empty, choose the folder again.</li>
+<li>The app skips hidden items, symbolic links and packages such as Apple Photos libraries. Export originals from Photos to a regular folder first. Keep the chosen root at the same path for catalog continuity.</li>
+</ul>
+<h2>Review your library</h2>
+<p>Click anywhere on a thumbnail to toggle its selection. Double-click for a single preview. In Review or Duplicates, <strong>Preview Group</strong> opens two items side by side. The best pick or protected original stays on the left. Use the arrows to browse other items on the right, or <strong>Swap sides</strong> to change the reference. A single remaining photo opens on its own.</p>
+<p>Each category remembers your place while you browse. When an item disappears, the gallery anchors to the next available item or a preceding item at the end.</p>
+<ul>
+<li><strong>Duplicates</strong> checks file hashes and compares contents. The oldest copy is locked in this view. <strong>Select All Duplicates</strong> skips the originals.</li>
+<li><strong>Irrelevant</strong> suggests files without detected people or event cues. Photos within 15 minutes of detected activity are also excluded. The app samples videos, so some moments can be missed.</li>
+<li><strong>Review</strong> groups similar pictures and can recommend several picks when different people appear. It compares face crops within each group on your Mac and discards the comparisons. Uncertain matches favor the strongest overall shot. You can keep any photo regardless of the badge. Expression, eye, sharpness and lighting estimates can be wrong. Check small faces and fast movement before deleting.</li>
+<li><strong>Keep</strong> clears selected items from just that category. <strong>All</strong> keeps them available. Galleries show newest first.</li>
+<li>The warning triangle indicates incomplete analysis. These files stay out of Irrelevant. Similarity may still work using thumbnails. Detection and playback depend on macOS codec and Vision support.</li>
+</ul>
+<h2>Keyboard shortcuts</h2>
+<p>Press <strong>?</strong> or choose <strong>Help → Keyboard Shortcuts</strong> for the in-app list.</p>
+<ul>
+<li><strong>Arrow keys</strong> move through the grid. <strong>Shift + arrows</strong> and <strong>Shift + click</strong> select a range. <strong>⌘ click</strong> toggles an item.</li>
+<li><strong>⌘A</strong> selects eligible items. <strong>Esc</strong> clears selection or closes preview while keeping the selection.</li>
+<li><strong>Return</strong> opens preview. <strong>Space</strong> opens or closes a photo preview and plays or pauses video.</li>
+<li><strong>Left and right</strong> browse previews. <strong>F</strong> toggles full screen. <strong>⌘I</strong> shows file details.</li>
+<li><strong>⌘K</strong> keeps selected items in review categories. <strong>⌘Delete</strong> requests confirmation to move them to Trash.</li>
+<li><strong>⌘S</strong> scans again. <strong>⌘O</strong> chooses a folder. <strong>⌘1–4</strong> switch between Duplicates, Irrelevant, Review and All.</li>
+</ul>
+<p>For video, move the pointer over the player to see playback controls. When a clip can’t load, try <strong>Open in QuickTime Player</strong>. A renamed extension alone cannot make a codec playable.</p>
+<h2>Delete and restore</h2>
+<p><strong>Delete</strong> moves originals into a hidden folder named <code>.GlubbyPhotos-Trash</code> under the selected folder. Open <strong>All → Trash</strong> to restore them or permanently delete them. Only permanent deletion frees space. If a restore path is occupied, move the conflicting file aside first. Keep the catalog and hidden folder together when backing up. Avoid managing overlapping parent and child folders as separate libraries.</p>
+<h2>Rename</h2>
+<p><strong>Rename Files</strong> affects all active media in the library. Set photo and video prefixes and starting numbers separately. Each sequence runs oldest first, retains zero padding and keeps each file in its original folder. Check the preview before applying changes.</p>
+<p><strong>Changing extensions does not convert media.</strong> A HEIC renamed to .jpeg still contains HEIC data and may fail in other apps. Turn off the extension option to retain the original extensions. Use <strong>… → Undo Last Rename</strong> to reverse a batch. Restore any trashed files in that batch first.</p>
+<h2>Updates</h2>
+<p>Use <strong>Help → Show Project in Finder</strong> to find the editable project. <strong>Relink Project</strong> reconnects a moved source folder. To update, quit the app, open the repository in Terminal and run git pull --ff-only followed by ./Source/build.sh install. Your library is stored separately from the app.</p></main></html>
